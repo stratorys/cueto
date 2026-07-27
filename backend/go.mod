@@ -3,7 +3,7 @@ module github.com/stratorys/cueto/backend
 go 1.26.4
 
 require (
-	cuelang.org/go v0.17.0
+	cuelang.org/go v0.17.1
 	github.com/gin-gonic/gin v1.12.0
 	github.com/go-git/go-git/v5 v5.19.1
 	github.com/joho/godotenv v1.5.1
